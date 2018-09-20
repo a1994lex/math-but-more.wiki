@@ -1,1 +1,3 @@
-Welcome to the math-but-more wiki! We have much to add! 
+# Math But More
+
+Welcome to the the wiki! We have much to add! 
