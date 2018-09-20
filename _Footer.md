@@ -1,0 +1,1 @@
+Striving to make the world a better place by helping people see math.
