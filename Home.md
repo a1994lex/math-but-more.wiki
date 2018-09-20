@@ -1,1 +1,1 @@
-Welcome to the math-but-more wiki!
+Welcome to our wiki!
