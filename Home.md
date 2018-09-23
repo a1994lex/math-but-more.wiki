@@ -10,7 +10,7 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 
 1. Beka Hill - Team Leader
 2. Finn Jameson - Project Manager
-3. Brandon Bingham
+3. Brandon Bingham - Lead Leader
 4. Tyler Merser - UX Design
 5. Kyle Morage 
 6. Alex Wilson- Architect 
