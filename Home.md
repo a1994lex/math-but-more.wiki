@@ -6,12 +6,13 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 
 ![Math, But More](http://f3y.com/wp-content/uploads/2010/11/kids-spell-math.jpg)
 
-## Interested Individuals
+## TEAM MEMBERS
 
-1. Beka Hill
-2. Finn Jameson
+1. Beka Hill - Team Leader
+2. Finn Jameson - Project Manager
 3. Brandon Bingham
-4. Jacob Easley
-5. Kyle March
-6. Autumn Chapman
-7. Nelson Whitney
+4. Tyler Merser - UX Design
+5. Kyle Morage 
+6. Alex Wilson- Architect 
+
+Our Work Assignments are being stored on Trello.
