@@ -16,3 +16,6 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 6. Alex Wilson- Architect 
 
 Our Work Assignments are being stored on Trello.
+
+our Github Repo
+https://github.com/a1994lex/math-but-more
