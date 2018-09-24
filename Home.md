@@ -1,4 +1,4 @@
-We propose building an online resource for elementary school teachers to allow them to share the practical and (honestly cooler) applications of math with their students.
+We propose building an online resource for elementary school teachers to allow them to share the practical (and honestly cooler) applications of math with their students.
 
 for example:
 addition and subtraction can but used on images.
