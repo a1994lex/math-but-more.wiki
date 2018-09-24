@@ -12,7 +12,7 @@ Physics! Sound wave manipulation! Statistics! Fractals! So many things that neve
 2. Finn Jameson - Project Manager
 3. Brandon Bingham - Lead Leader
 4. Tyler Mercer - UX Design
-5. Kyle Morage 
+5. Kyle March
 6. Alex Wilson- Architect 
 
 Our Work Assignments are being stored on Trello.
