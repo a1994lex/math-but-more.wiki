@@ -21,6 +21,6 @@ Our Work Assignments are being stored on Trello.
 
 [Status Report 1](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/OrgChart.pdf)
 
-[Org Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/CS428-weekly-status-report%201.pdf)
+[Org Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/OrgChart.pdf)
 
 [Roles and Responsibilities](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/Roles%20and%20Responsibilities.pdf)
