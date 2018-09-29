@@ -8,12 +8,12 @@ Physics! Sound wave manipulation! Statistics! Fractals! So many things that neve
 
 ## TEAM MEMBERS
 
-1. Beka Hill - Team Leader
+1. Beka Hill - Applet Creator/ Research Analyst
 2. Finn Jameson - Project Manager
-3. Brandon Bingham - Lead Leader
-4. Tyler Mercer - UX Design
-5. Kyle March
-6. Alex Wilson- Architect 
+3. Brandon Bingham - Applet Creator/Game Engineer
+4. Tyler Mercer - UX Design/ Qa
+5. Kyle March - Back End Developer
+6. Alex Wilson- Chief Architect 
 
 Our Work Assignments are being stored on Trello.
 
@@ -22,3 +22,5 @@ Our Work Assignments are being stored on Trello.
 [Status Report 1](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/OrgChart.pdf)
 
 [Org Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/CS428-weekly-status-report%201.pdf)
+
+[Roles and Responsibilities](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/Roles%20and%20Responsibilities.pdf)
