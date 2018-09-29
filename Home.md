@@ -18,3 +18,5 @@ Physics! Sound wave manipulation! Statistics! Fractals! So many things that neve
 Our Work Assignments are being stored on Trello.
 
 [Our Github Repo](https://github.com/a1994lex/math-but-more)
+[Status Report 1](files/path/to/file "ALT TEXT")
+[Org Chart](files/path/to/file "ALT TEXT")
