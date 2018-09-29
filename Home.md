@@ -18,5 +18,7 @@ Physics! Sound wave manipulation! Statistics! Fractals! So many things that neve
 Our Work Assignments are being stored on Trello.
 
 [Our Github Repo](https://github.com/a1994lex/math-but-more)
-[Status Report 1](files/path/to/file "ALT TEXT")
-[Org Chart](files/path/to/file "ALT TEXT")
+
+[Status Report 1](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/OrgChart.pdf)
+
+[Org Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/CS428-weekly-status-report%201.pdf)
