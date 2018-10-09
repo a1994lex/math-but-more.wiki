@@ -9,6 +9,7 @@
     * Be extremely intuitive and easy to use (Action)
     * Actually be entertaining to use (Reward)
     * Clearly indicate the students' achievements (Investment)
+    * Appeal to newfound sense of mastery and autonomy (Internal Trigger)
 * Promote [perceived self-efficacy](https://www.uky.edu/~eushe2/Bandura/Bandura1993EP.pdf) and sense of mastery
   * Write copy-text to promote curiosity and discovery (e.g. in applet descriptions)
   * Write copy-text to promote growth mindset and perceived self-efficacy (e.g. upon user success _or failure_ within an applet)
