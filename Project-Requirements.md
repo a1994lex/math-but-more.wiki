@@ -15,11 +15,13 @@
   * Write copy-text to promote growth mindset and perceived self-efficacy (e.g. upon user success _or failure_ within an applet)
 # Functionality & Characteristics
 ## General
-* Will follow [Material Design](https://material.io/) guidelines (with occasional digression, e.g. to avoid [mystery meat icons](https://medium.freecodecamp.org/material-design-and-the-mystery-meat-navigation-problem-65425fb5b52e))
+* Will follow [Material Design](https://material.io/) guidelines (with occasional justified digression, e.g. avoiding Material Design's infatuation with [mystery meat icons](https://medium.freecodecamp.org/material-design-and-the-mystery-meat-navigation-problem-65425fb5b52e))
 * Color scheme:
   * Primary app color (for app bar, buttons, etc.): [#00206F](https://www.color-hex.com/color/00206f) (dark blue)
   * Secondary colors: (for tags, accents, etc.): [#AAFF66](https://www.color-hex.com/color/aaff66) (light lime green), [#FFCC66](https://www.color-hex.com/color/ffcc66) (light orange)
     * Some accents will be done using a gradient between the two secondary colors
+* UI design will follow Mortensen's Law:
+   > The number of steps required to perform an action should be inversely proportional to the frequency with which that action is taken.
 ## Landing Page
 * Grade range selection (set of buttons), e.g K-2, 3-5, 6-8, 9-12
   * For now, only the 6-8 button will be functional (the others will be greyed out)
