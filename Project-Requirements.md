@@ -15,15 +15,16 @@
   * Write copy-text to promote growth mindset and perceived self-efficacy (e.g. upon user success _or failure_ within an applet)
 # Functionality & Characteristics
 ## General
-* Will follow Material Design guidelines (with occasional digression, e.g. to avoid [mystery meat icons](https://medium.freecodecamp.org/material-design-and-the-mystery-meat-navigation-problem-65425fb5b52e))
+* Will follow [Material Design](https://material.io/) guidelines (with occasional digression, e.g. to avoid [mystery meat icons](https://medium.freecodecamp.org/material-design-and-the-mystery-meat-navigation-problem-65425fb5b52e))
 * Color scheme:
   * Primary app color (for app bar, buttons, etc.): [#00206F](https://www.color-hex.com/color/00206f) (dark blue)
   * Secondary colors: (for tags, accents, etc.): [#AAFF66](https://www.color-hex.com/color/aaff66) (light lime green), [#FFCC66](https://www.color-hex.com/color/ffcc66) (light orange)
     * Some accents will be done using a gradient between the two secondary colors
 ## Landing Page
-* Grade range selection
+* Grade range selection (set of buttons), e.g K-2, 3-5, 6-8, 9-12
+  * For now, only the 6-8 button will be functional (the others will be greyed out)
   * Page stores selection in cookie and assumes that selection on future visits
-* Hero image? (App mascot?)
+* [Hero image](https://uxplanet.org/images-that-dont-stink-how-to-choose-pictures-for-a-landing-page-391a05ebde73)? (App mascot?)
 * Testimonials / Reviews / Acclaim from real teachers
 * Link to "About" page
 ## Applets List
@@ -49,10 +50,12 @@ An interactive demonstration of simple transformation matrices as they apply to 
 ### Programmable Robot
 A game in which the user programs a robot to get through a (concrete, not abstract) maze.
 ### angles.yum
-A game in which the user plays as a segment of a circle with its angle value listed, and must "consume" other angles to reach exactly 360 degrees (and then 720, etc).
+A game in which the user controls a segment of a circle with its angle value listed, and must "consume" other angles to reach exactly 360 degrees (and then 720, etc).
 # Milestones
 ## 10 November
+???
 ## 12 December
+???
 # Technologies & Tools
 ## Frontend (General)
 * React
