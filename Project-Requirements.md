@@ -1,5 +1,4 @@
 # Conceptual Overview
-## Summary
 "Math, But More" will be a web app that provides a library of games and interactive demos illustrating how mathematics concepts apply to real-life situations/careers.
 ## Behavioral Design Goals
 * Main Goal: **Promote self-driven and lifelong learning** by helping kids develop a rewarding sense of mastery of math concepts and autonomy in their math (and math discovery) skills.
