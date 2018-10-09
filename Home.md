@@ -26,4 +26,4 @@ Our Work Assignments are being stored on Trello.
 
 [Roles and Responsibilities](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/Roles%20and%20Responsibilities.pdf)
 
-[Project Requirements](https://github.com/a1994lex/math-but-more/blob/statusReportWeek2/src/resources/Project%20Requirements.pdf)
+[Project Requirements](https://github.com/a1994lex/math-but-more/wiki/Project-Requirements)
