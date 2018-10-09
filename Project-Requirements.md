@@ -4,7 +4,7 @@
 * Main Goal: **Promote self-driven and lifelong learning** by helping kids develop a rewarding sense of mastery of math concepts and autonomy in their math (and math discovery) skills.
 * Keep the users engaged in the app 
   * Teachers shouldn't have to convince their students to use it!
-  * Employ [Nir Eyal's Hook Model](https://www.startupgrind.com/blog/how-to-use-the-hooked-model-to-turn-your-product-into-a-habit/) to be engaging and (productively) habit-forming 
+  * Employ [Nir Eyal's Hook Model](https://www.startupgrind.com/blog/how-to-use-the-hooked-model-to-turn-your-product-into-a-habit/) to keep user's engaged
     * Appeal to kids' desire for entertainment (Trigger)
     * Be extremely intuitive and easy to use (Action)
     * Actually be entertaining to use (Reward)
