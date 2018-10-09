@@ -50,6 +50,9 @@ An interactive demonstration of simple transformation matrices as they apply to 
 A game in which the user programs a robot to get through a (concrete, not abstract) maze.
 ### angles.yum
 A game in which the user plays as a segment of a circle with its angle value listed, and must "consume" other angles to reach exactly 360 degrees (and then 720, etc).
+# Milestones
+## 10 November
+## 12 December
 # Technologies & Tools
 ## Frontend (General)
 * React
