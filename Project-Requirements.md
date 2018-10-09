@@ -70,14 +70,16 @@ A game in which the user controls a segment of a circle with its angle value lis
 * Amazon Web Services
 * NodeJS
 * FlowTypes (for enforcing stronger variable types)
-## Word Problems Applet
+## Applets
+### Word Problems Applet
 * Find a word problem API?
-## Back-Mapping / Homography
+### Back-Mapping / Homography Applet
 * React DnD (drag and drop library for React)
 * Finn's homography algorithm
-## Transformation Matrices
-## Programmable Robot in Maze
-## Angles.yum
+### Transformation Matrices Applet
+### Programmable Robot in Maze Applet
+* [Blockly](https://developers.google.com/blockly/) for programming the robot via user-created JS
+### Angles.yum Applet
 * Look at what slither.io uses for mouse following?
 # Other
 ## Optional fancy features
