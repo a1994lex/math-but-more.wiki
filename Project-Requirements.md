@@ -59,6 +59,7 @@ A game in which the user controls a segment of a circle with its angle value lis
 # Technologies & Tools
 ## Frontend (General)
 * React
+  * Maybe [Material Design React Library](https://www.muicss.com/docs/v1/css-js/customization)
 * FlowTypes (for enforcing stronger variable types)
 * Redux
 * LESS
