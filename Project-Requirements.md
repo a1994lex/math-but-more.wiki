@@ -54,9 +54,9 @@ A game in which the user programs a robot to get through a (concrete, not abstra
 ### angles.yum
 A game in which the user controls a segment of a circle with its angle value listed, and must "consume" other angles to reach exactly 360 degrees (and then 720, etc).
 # Milestones
-## 10 November
+## 12 November
 ???
-## 12 December
+## 10 December
 ???
 # Technologies & Tools
 ## Frontend (General)
