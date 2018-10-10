@@ -55,9 +55,11 @@ A game in which the user programs a robot to get through a (concrete, not abstra
 A game in which the user controls a segment of a circle with its angle value listed, and must "consume" other angles to reach exactly 360 degrees (and then 720, etc).
 # Milestones
 ## 12 November
-???
+* Applets list page complete
+* Three applets completed 
 ## 10 December
-???
+* Landing page complete
+* All five applets completed
 # Technologies & Tools
 ## Frontend (General)
 * React
