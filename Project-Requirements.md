@@ -64,7 +64,7 @@ A game in which the user controls a segment of a circle with its angle value lis
 ## Frontend (General)
 * React
   * Maybe [MUI](https://www.muicss.com/docs/v1/css-js/customization) or [Material-UI](https://material-ui.com/)
-* [Flow](https://flow.org/en/) (for enforcing stronger variable types)
+* [Flow](https://flow.org/en/) or [Prop-types](https://www.npmjs.com/package/prop-types) (for enforcing stronger variable types)
 * Redux
 * [LESS](http://lesscss.org/)
 * [Prettier](https://github.com/prettier/prettier) (for code styling)
