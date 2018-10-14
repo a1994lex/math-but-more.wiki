@@ -21,9 +21,13 @@ Our Work Assignments are being stored on Trello.
 
 [Status Report 1](https://github.com/a1994lex/math-but-more/blob/43b818142ac8772332adeac75d3ba2a25b804153/CS428-weekly-status-report%201.pdf)
 [Status Report 2](https://github.com/a1994lex/math-but-more/blob/statusReportWeek2/src/resources/CS428-weekly-status-report%202.pdf)
+[Status Report 3](https://github.com/a1994lex/math-but-more/blob/statusReportWeek3/docs/CS428-weekly-status-report%203.pdf)
 
 [Org Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/OrgChart.pdf)
 
 [Roles and Responsibilities](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/Roles%20and%20Responsibilities.pdf)
 
 [Project Requirements](https://github.com/a1994lex/math-but-more/wiki/Project-Requirements)
+
+[Pert Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek3/docs/PERT%20Diagram%20(1).pdf)
+[Gantt Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek3/docs/Gantt%20Chart%20-%20Main.pdf)
