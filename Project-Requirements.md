@@ -23,7 +23,7 @@
 * UI design will follow Mortensen's Law:
    > The number of steps required to perform an action should be inversely proportional to the frequency with which that action is taken.
 ## Landing Page
-* Grade range selection (set of buttons), e.g K-2, 3-5, 6-8, 9-12
+* Simple "Get Started" call-to-action button that leads to an in-place grade range selection (set of buttons), e.g K-2, 3-5, 6-8, 9-12
   * For now, only the 6-8 button will be functional (the others will be greyed out)
   * Page stores selection in cookie and assumes that selection on future visits
 * [Hero image](https://uxplanet.org/images-that-dont-stink-how-to-choose-pictures-for-a-landing-page-391a05ebde73)? (App mascot?)
