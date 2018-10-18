@@ -9,14 +9,11 @@ The audience for this document includes the chief architect and lead members in 
 # 1. Introduction
 _The first section of the SDD is an Introduction. Its purpose is to provide a brief overview of the function of the system and the reasons for its development, its scope, and references to the development context (e.g., reference to the problem statement written by the client, references to existing systems, feasibility studies, and the RAD)._
    ### 1.1 Purpose of the system
-       _The purpose of our system is to help school students learn math fundamentals through different mathematical puzzles, games, and demonstrations.   
    ### 1.2 Design Goals
    ### 1.3 Definitions, acronyms, and abbreviations
    ### 1.4 References
    ### 1.5 References
    ### 1.6 Overview
-# 2. System Architecture
-
 # 2. Current software architecture
 _This section describes the current state of affairs, from a system insiders perspective. Particular attention and detail should be given to any portions of the current system that may be incorporated into the new one ("legacy" code)._
 # 3. Proposed software architecture
