@@ -91,3 +91,4 @@ A game in which the user controls a segment of a circle with its angle value lis
 * An "edutainment" games site (e.g. CoolMathGames)
 * A social network
 * An app with a teacher-side interface
+* A piece of crap
