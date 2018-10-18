@@ -9,7 +9,9 @@ The audience for this document includes the chief architect and lead members in 
 # 1. Introduction
 _The first section of the SDD is an Introduction. Its purpose is to provide a brief overview of the function of the system and the reasons for its development, its scope, and references to the development context (e.g., reference to the problem statement written by the client, references to existing systems, feasibility studies, and the RAD)._
    ### 1.1 Purpose of the system
+   Promote self-driven and lifelong learning by helping kids develop a rewarding sense of mastery of math concepts and autonomy in their math (and math discovery) skills.
    ### 1.2 Design Goals
+   Provide a simple user experience of applets alongside a lightweight server. Use well thought of file and class names, and describe all javascript objects
    ### 1.3 Definitions, acronyms, and abbreviations
    ### 1.4 References
    ### 1.5 References
