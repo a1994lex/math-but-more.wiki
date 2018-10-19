@@ -31,10 +31,17 @@ _Describe the user model of the system in terms od an access matrix. This sectio
    ### 3.7 Boundary conditions
 _List and describe the boundary conditions: startup, shutdown, and error behavior of the system._
 # 4. Subsystem architectures
+## 4.1 Applets
+### General
+### Angles
+### Homography
+### Robot Maze
+### Translation Matrix
+### Word Problems
 ### For each subsystem identified in section 3.2, give the
 1. subsystem architecture: its design, either as a known pattern or a new design;
 2. the subsystem interface or API; and (
 3. a brief description of the implementation plan for the subsystem.
 
-# 5. Glossary
-_A glossary of all entities defined and used in the software, to ensure consistency in the design and implementation. These definitions should be precise and expressed in the language of software developers. Where terms originate from the RAD Glossary, make appropriate correlating references. Aka the Data Dictionary_
+# 5. Identify Hard Problems
+
