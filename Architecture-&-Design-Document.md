@@ -56,6 +56,14 @@ _This section describes the top level software architecture for our system under
 ## 4.1 Applets
 ### General
 ### Angles
+#### Requirements
+- React-Spring: To show animations in the game component.
+- Problem Generator: To generate random radian additions
+- Svgs: To represent the gameboard and the game pieces
+#### Breakdown:
+The Game is comprised of one main svg 'game board' which the user can hover their mouse across in order to determine where there game piece (the pie shape) travels. The pie svg will dynamically change as it eats 'radian' and 'degree' game pieces. This will be done by splitting the applet into key components such as PieShape, Board, GameProblem, and GamePiece relying on a the state of the Game component.
+#### Wireframe
+[[images/angles-wireframe.png]]
 ### Homography
 ### Robot Maze
 ### Translation Matrix
