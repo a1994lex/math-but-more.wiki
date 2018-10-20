@@ -20,7 +20,6 @@ _We will now provide a brief overview of the function of the system and the reas
    - Minimize duplication of code
    - Use of composition rather than inheritance
    - Create classes with well-defined properties and states
-  [//]: # (End List)
    ### 1.3 Definitions, acronyms, and abbreviations
    #### Applets
    Accessed by a route from the homepage of the client system, an applet encompasses a principle in math and engages a student in a unique application of that principle. The system primarily depends on several independent applets.
@@ -41,15 +40,13 @@ _This section describes the top level software architecture for our system under
    - Homepage
       - Organization
    - Redux Store
-   [//]: # (End List)
   #### Server
    - AWS
-   [//]: # (End List)
 
    ### 2.4 Persistent data management
    For version 1.0 there will be no persistent data, and therefore the system will not need persistent data management. We won't use a database. We hope that with more time, version 2.0 we will be able to desing a database model with a user table and a class table.
    ###  2.5 Access control and security
-   The system is currently being developed in a public repository on [GitHub](https://github.com/), where any additions to the master branch must be reviewed by at least one other collaborator. We decided to make it a public repo... FINN WHY IS THIS A PUBLIC REPO AGAIN?
+   The system is currently being developed in a public repository on [GitHub](https://github.com/a1994lex/math-but-more), where any additions to the master branch must be reviewed by at least one other collaborator. We decided to make it a public repo... FINN WHY IS THIS A PUBLIC REPO AGAIN?
 
 
 # 3. Subsystem architectures
