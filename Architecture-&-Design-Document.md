@@ -51,8 +51,8 @@ _This section describes the top level software architecture for our system under
 
 # 3. Subsystem architectures
 ## 4.1 Applets
-### General
-### Angles
+_Applets define the user experience and each is independently designed with our system goals in mind._
+### 4.1.1 Angles
 #### Requirements
 - React-Spring: To show animations in the game component.
 - Problem Generator: To generate random radian additions
@@ -61,11 +61,11 @@ _This section describes the top level software architecture for our system under
 The Game is comprised of one main svg 'game board' which the user can hover their mouse across in order to determine where there game piece (the pie shape) travels. The pie svg will dynamically change as it eats 'radian' and 'degree' game pieces. This will be done by splitting the applet into key components such as PieShape, Board, GameProblem, and GamePiece relying on a the state of the Game component.
 #### Wireframe
 [[images/angles-wireframe.png]]
-### Homography
-### Robot Maze
-### Translation Matrix
-### Word Problems
-### Negation Reflex
+### 4.1.2 Homography
+### 4.1.3 Robot Maze
+### 4.1.4 Translation Matrix
+### 4.1.5 Word Problems
+### 4.1.6 Negation Reflex
 This app will start up with an array of randomly generated pair of integers that will be used for the round. It will finish when the problems are done or the time is up. To play again a button will be pressed to reset the array and timer.
 The old problems should not be in the list (unless they are re-randomly generated).
 The user should not have to click on a text field to input the number or press enter after a suitably long number has been input, it should be input automatically when a number key and the "-" key is pressed, but not when any other type of key is pressed. (this may be a hard problem).
