@@ -69,10 +69,6 @@ The Game is comprised of one main svg 'game board' which the user can hover thei
 This app will start up with an array of randomly generated pair of integers that will be used for the round. It will finish when the problems are done or the time is up. To play again a button will be pressed to reset the array and timer.
 The old problems should not be in the list (unless they are re-randomly generated).
 The user should not have to click on a text field to input the number or press enter after a suitably long number has been input, it should be input automatically when a number key and the "-" key is pressed, but not when any other type of key is pressed. (this may be a hard problem).
-### For each subsystem identified in section 3.2, give the
-1. subsystem architecture: its design, either as a known pattern or a new design;
-2. the subsystem interface or API; and (
-3. a brief description of the implementation plan for the subsystem.
 
 # 4. Glossary
 _A glossary of all entities defined and used in the software, to ensure consistency in the design and implementation._
