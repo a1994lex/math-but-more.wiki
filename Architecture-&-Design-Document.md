@@ -62,9 +62,27 @@ The Game is comprised of one main svg 'game board' which the user can hover thei
 #### Wireframe
 [[images/angles-wireframe.png]]
 ### 4.1.2 Homography
+#### Requirements
+- Math.js: to complete all the matrix multiplication
+- A checker for .jpg files
+- A converter from .jpg to matrix and back
+#### Breakdown:
+The applet will take an image that is given to it, confirm that it is a .jpg as that is all it is meant to handle.  Then convert the image to a matrix and apply interpolation, backwards mapping, and geometric tests on it to move that image into a second image (similar to photoshop but 3 dimensional)
+[[images/homography.jpg]]
 ### 4.1.3 Robot Maze
 ### 4.1.4 Translation Matrix
+#### Requirements
+- Math.js for matrix multiplication
+- A checker for .jpg files
+- a converter from .jpg to matrix and back
+#### Breakdown:
+The applet with take an image given to it along with parameters for translation, scaling, and rotation.  Then it will convert the image to a matrix and apply the parameters; outputing the results to screen for the user to see
+[[images/matrixTransfomrs.jpeg]]
 ### 4.1.5 Word Problems
+#### Requirements
+- Possibly an API for the word problems
+#### Breakdown:
+A random word problem will be generated when a student goes to this screen and then attempts to solve it.  If the student needs more helping solving this steps to obtain the solution will appear
 ### 4.1.6 Negation Reflex
 This app will start up with an array of randomly generated pair of integers that will be used for the round. It will finish when the problems are done or the time is up. To play again a button will be pressed to reset the array and timer.
 The old problems should not be in the list (unless they are re-randomly generated).
@@ -73,3 +91,5 @@ The user should not have to click on a text field to input the number or press e
 # 4. Glossary
 _A glossary of all entities defined and used in the software, to ensure consistency in the design and implementation._
 # 5. Identify Hard Problems
+- One difficulty I forsee is converting images to matricies as there are very few resources for doing so in javascript
+- An API that has word problems we can use would be nice but, as of such we have not found one yet
