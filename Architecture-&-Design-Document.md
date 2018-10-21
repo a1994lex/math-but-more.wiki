@@ -84,7 +84,7 @@ The applet will contain an avatar that can move in 4 directions and must travers
 - a converter from .jpg to matrix and back
 #### Breakdown:
 The applet with take an image given to it along with parameters for translation, scaling, and rotation.  Then it will convert the image to a matrix and apply the parameters; outputing the results to screen for the user to see
-[[images/matrixTransforms.jpeg]
+[[images/matrixTransforms.jpeg]]
 ### 4.1.5 Word Problems
 #### Requirements
 - Possibly an API for the word problems
