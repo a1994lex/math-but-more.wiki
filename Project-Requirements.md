@@ -74,15 +74,22 @@ A game in which the user controls a segment of a circle with its angle value lis
 * [Flow](https://flow.org/en/) (for enforcing stronger variable types)
 ## Applets
 ### Word Problems Applet
-* Find a word problem API?
+* A map of questions with the keys being the questions and the data on the other end being the answers
+* Looking for an API of word problems, as that would be more dynamic and less work but we've had no such luck so far
 ### Back-Mapping / Homography Applet
 * [React DnD](https://github.com/react-dnd/react-dnd) (drag and drop library for React)
-* Finn's homography algorithm
+* a homography algorithm (basically its photoshop in 3D) it requires matrix manipulation on 3 counts (interpolation, backwards mapping, and geometric testing)
+* the focus will only be on .jpg images as the biggest amount of work is converting an image to a matrix; the matrix math can be done with the math.js library in react
 ### Transformation Matrices Applet
+* this is similar to the homography applet in terms of critical functionality, however the focus for this is rotating, translating, and scaling an image
+* there will probably need to be limits to the degree an image can be manipulated but we have not decided on those yet
 ### Programmable Robot in Maze Applet
 * [Blockly](https://developers.google.com/blockly/) for programming the robot via user-created JS
 ### Angles.yum Applet
 * Look at what [slither.io](slither.io) uses for mouse following?
+### Negation Reflex
+* This has to do with adding and subtracting numbers that may or may not be negative, its a confusing concept for middle schoolers
+* Allows users to input an answer to the problem given and then compare the results with the correct answer.
 # Other
 ## Optional fancy features
 * [App Mascot](https://medium.com/@rick.enrico/how-a-brand-mascot-can-make-your-business-more-personable-24320364a635)? 
@@ -91,4 +98,3 @@ A game in which the user controls a segment of a circle with its angle value lis
 * An "edutainment" games site (e.g. CoolMathGames)
 * A social network
 * An app with a teacher-side interface
-* A piece of crap
