@@ -95,7 +95,7 @@ A random word problem will be generated when a student goes to this screen and t
 This app will start up with an array of randomly generated integer pairs that will be used for the round. It will finish when the problems are done or the time is up. To play again a button will be pressed to reset the array and timer.
 The old problems should not be in the list (unless they are re-randomly generated).
 The user should not have to click on a text field to input the number or press enter after a suitably long number has been input, it should be input automatically when a number key and the "-" key is pressed, but not when any other type of key is pressed. (this may be a hard problem).
-
+(https://cs428byu.slack.com/files/UCRDNRKS8/FDJB6JUEQ/wireframenegationreflex.png)
 # 4. Glossary
 _A glossary of all entities defined and used in the software, to ensure consistency in the design and implementation._
 # 5. Identify Hard Problems
