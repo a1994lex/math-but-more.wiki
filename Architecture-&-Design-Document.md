@@ -7,34 +7,69 @@ Note that this is a "live" document that should be incrementally expanded and re
 The audience for this document includes the chief architect and lead members in charge of the development of each subsystem.
 
 # 1. Introduction
-_The first section of the SDD is an Introduction. Its purpose is to provide a brief overview of the function of the system and the reasons for its development, its scope, and references to the development context (e.g., reference to the problem statement written by the client, references to existing systems, feasibility studies, and the RAD)._
+_We will now provide a brief overview of the function of the system and the reasons for its development, its scope, and references to the development context (e.g., reference to the problem statement written by the client, references to existing systems)._
    ### 1.1 Purpose of the system
-   ### 1.2 Design Goals
-   ### 1.3 Definitions, acronyms, and abbreviations
-   ### 1.4 References
-   ### 1.5 References
-   ### 1.6 Overview
-# 2. Current software architecture
-_This section describes the current state of affairs, from a system insiders perspective. Particular attention and detail should be given to any portions of the current system that may be incorporated into the new one ("legacy" code)._
-# 3. Proposed software architecture
-_This section describes the top level software architecture for the system under development._
-   ### 3.1 Overview
-_The overview presents an architectural overview of the system, the "10,000 foot" perspective. AKA: the executive summary._
-   ### 3.2 Subsystem decomposition
-_Name the top-level subsystems comprising the system, along with a description of the responsibilities of each subsystem._
-   ###  3.3 Software/hardware mapping
-_Describe how subsystems are assigned to hardware and off-the-shelf components. Also list and explain issues introduced by multiple nodes and software re-use._
-   ### 3.4 Persistent data management
-_Describe the persistent data stored by the system and the data management infrastructure required for it. This section should include the description of data schemes, the selection of a database, and a description of the encapsulation of the database._
-   ###  3.5 Access control and security
-_Describe the user model of the system in terms od an access matrix. This section also describes security issues, such as the selection of an authentication mechanism, the use of encryption, and management of keys._
-   ### 3.7 Boundary conditions
-_List and describe the boundary conditions: startup, shutdown, and error behavior of the system._
-# 4. Subsystem architectures
-### For each subsystem identified in section 3.2, give the
-1. subsystem architecture: its design, either as a known pattern or a new design;
-2. the subsystem interface or API; and (
-3. a brief description of the implementation plan for the subsystem.
+   Promote self-driven and lifelong learning by helping kids develop a rewarding sense of mastery of math concepts and autonomy in their math (and math discovery) skills.
 
-# 5. Glossary
-_A glossary of all entities defined and used in the software, to ensure consistency in the design and implementation. These definitions should be precise and expressed in the language of software developers. Where terms originate from the RAD Glossary, make appropriate correlating references. Aka the Data Dictionary_
+   We hope to meet the demands of this scope through creating an open source system gallery that engages students in math activities that are applicable to the student's current math curriculum.
+   ### 1.2 Design Goals
+  - Provide a simple user experience of applets alongside a lightweight server.
+  - Use well thought of names for files and classes, and describe all JavaScript objects using flow types.
+  - Create a robust system to allow for easy addition of applets in the future.
+  - Engage in good system design principles such as:
+   - Minimize duplication of code
+   - Use of composition rather than inheritance
+   - Create classes with well-defined properties and states
+   ### 1.3 Definitions, acronyms, and abbreviations
+   #### Applets
+   Accessed by a route from the homepage of the client system, an applet encompasses a principle in math and engages a student in a unique application of that principle. The system primarily depends on several independent applets.
+
+# 2. Proposed software architecture
+_This section describes the top level software architecture for our system under development._
+   ### 2.1 Overview
+   The software proposed is a simple web gallery where teachers may direct their students to visit and explore different math activities designed to help the students mentally process and enjoy math concepts being learned at their grade level. For the initial system, version 1.0, the results and data of our system applets will not provide any persistent data for a user model.
+  ### 2.2 Subsystem decomposition
+  #### Client
+   - Applets
+      - Angles
+      - Homography
+      - Robot Maze
+      - Translation Matrix
+      - Word Problems
+      - Negation Reflex
+   - Homepage
+      - Organization
+   - Redux Store
+  #### Server
+   - AWS
+
+   ### 2.4 Persistent data management
+   For version 1.0 there will be no persistent data, and therefore the system will not need persistent data management. We won't use a database. We hope that with more time, version 2.0 we will be able to desing a database model with a user table and a class table.
+   ###  2.5 Access control and security
+   The system is currently being developed in a public repository on [GitHub](https://github.com/a1994lex/math-but-more), where any additions to the master branch must be reviewed by at least one other collaborator. We decided to make it a public repo... FINN WHY IS THIS A PUBLIC REPO AGAIN?
+
+
+# 3. Subsystem architectures
+## 4.1 Applets
+_Applets define the user experience and each is independently designed with our system goals in mind._
+### 4.1.1 Angles
+#### Requirements
+- React-Spring: To show animations in the game component.
+- Problem Generator: To generate random radian additions
+- Svgs: To represent the gameboard and the game pieces
+#### Breakdown:
+The Game is comprised of one main svg 'game board' which the user can hover their mouse across in order to determine where there game piece (the pie shape) travels. The pie svg will dynamically change as it eats 'radian' and 'degree' game pieces. This will be done by splitting the applet into key components such as PieShape, Board, GameProblem, and GamePiece relying on a the state of the Game component.
+#### Wireframe
+[[images/angles-wireframe.png]]
+### 4.1.2 Homography
+### 4.1.3 Robot Maze
+### 4.1.4 Translation Matrix
+### 4.1.5 Word Problems
+### 4.1.6 Negation Reflex
+This app will start up with an array of randomly generated pair of integers that will be used for the round. It will finish when the problems are done or the time is up. To play again a button will be pressed to reset the array and timer.
+The old problems should not be in the list (unless they are re-randomly generated).
+The user should not have to click on a text field to input the number or press enter after a suitably long number has been input, it should be input automatically when a number key and the "-" key is pressed, but not when any other type of key is pressed. (this may be a hard problem).
+
+# 4. Glossary
+_A glossary of all entities defined and used in the software, to ensure consistency in the design and implementation._
+# 5. Identify Hard Problems
