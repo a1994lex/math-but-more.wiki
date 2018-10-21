@@ -78,6 +78,8 @@ This is a mini-game that encourages the user to do math that involves negative n
 ### Word Problems Applet
 * A map of questions with the keys being the questions and the data on the other end being the answers
 * Looking for an API of word problems, as that would be more dynamic and less work but we've had no such luck so far
+* Might just scrape problems from an open textbook (like [this](https://open.umn.edu/opentextbooks/textbooks/algebra-and-trigonometry) or [this](https://open.umn.edu/opentextbooks/textbooks/college-algebra-2015) or [this](https://open.umn.edu/opentextbooks/textbooks/college-trigonometry) and parametrize them
+  * In this case, we'd store the problem description, ranges for the parameters, and the parametric solution in a JSON file. We could store the parametric solution as a string containing Javascript, and evaluate it using `eval()`
 ### Back-Mapping / Homography Applet
 * [React DnD](https://github.com/react-dnd/react-dnd) (drag and drop library for React)
 * a homography algorithm (basically its photoshop in 3D) it requires matrix manipulation on 3 counts (interpolation, backwards mapping, and geometric testing)
