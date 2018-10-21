@@ -44,9 +44,9 @@ _This section describes the top level software architecture for our system under
    - AWS
 
    ### 2.4 Persistent data management
-   For version 1.0 there will be no persistent data, and therefore the system will not need persistent data management. We won't use a database. We hope that with more time, version 2.0 we will be able to desing a database model with a user table and a class table.
+   For version 1.0 there will be no persistent data, and therefore the system will not need persistent data management. We won't use a database. We hope that with more time, for version 2.0 we will be able to design a database model with a user table and a class table.
    ###  2.5 Access control and security
-   The system is currently being developed in a public repository on [GitHub](https://github.com/a1994lex/math-but-more), where any additions to the master branch must be reviewed by at least one other collaborator. We decided to make it a public repo... FINN WHY IS THIS A PUBLIC REPO AGAIN?
+   The system is currently being developed in a public repository on [GitHub](https://github.com/a1994lex/math-but-more), where any additions to the master branch must be reviewed by at least one other collaborator.
 
 
 # 3. Subsystem architectures
@@ -67,7 +67,7 @@ The Game is comprised of one main svg 'game board' which the user can hover thei
 - A checker for .jpg files
 - A converter from .jpg to matrix and back
 #### Breakdown:
-The applet will take an image that is given to it, confirm that it is a .jpg as that is all it is meant to handle.  Then convert the image to a matrix and apply interpolation, backwards mapping, and geometric tests on it to move that image into a second image (similar to photoshop but 3 dimensional)
+The applet will take an image that is given to it, confirm that it is a .jpg as that is all it is meant to handle.  Then convert the image to a matrix and apply interpolation, backwards mapping, and geometric tests on it to move that image into a second image (similar to Photoshop but 3 dimensional)
 [[images/homography.jpg]]
 ### 4.1.3 Robot Maze
 #### Requirements
@@ -83,20 +83,21 @@ The applet will contain an avatar that can move in 4 directions and must travers
 - A checker for .jpg files
 - a converter from .jpg to matrix and back
 #### Breakdown:
-The applet with take an image given to it along with parameters for translation, scaling, and rotation.  Then it will convert the image to a matrix and apply the parameters; outputing the results to screen for the user to see
+The applet with take an image given to it along with parameters for translation, scaling, and rotation.  Then it will convert the image to a matrix and apply the parameters; outputting the results to screen for the user to see
 [[images/matrixTransforms.jpeg]]
 ### 4.1.5 Word Problems
 #### Requirements
 - Possibly an API for the word problems
+- If we can't find an API, the applet will draw from a selection of word problems drawn from open math textbooks (like [these](https://open.umn.edu/opentextbooks/subjects/7)). The word problems will be parametrized and stored in JSON, along with parametric solutions stored as strings containing JSON functions. When the program selects a problem from this JSON problem set, it'll generate random parameters and run the parametric solution on those parameters to find the correct answer, and will compare the students' input to this calculated value
 #### Breakdown:
-A random word problem will be generated when a student goes to this screen and then attempts to solve it.  If the student needs more helping solving this steps to obtain the solution will appear
+A random word problem will be generated when a student goes to this screen and then attempts to solve it.  If the student needs more help solving the problem, suggestions and tips will appear.
 ### 4.1.6 Negation Reflex
-This app will start up with an array of randomly generated pair of integers that will be used for the round. It will finish when the problems are done or the time is up. To play again a button will be pressed to reset the array and timer.
+This app will start up with an array of randomly generated integer pairs that will be used for the round. It will finish when the problems are done or the time is up. To play again a button will be pressed to reset the array and timer.
 The old problems should not be in the list (unless they are re-randomly generated).
 The user should not have to click on a text field to input the number or press enter after a suitably long number has been input, it should be input automatically when a number key and the "-" key is pressed, but not when any other type of key is pressed. (this may be a hard problem).
 
 # 4. Glossary
 _A glossary of all entities defined and used in the software, to ensure consistency in the design and implementation._
 # 5. Identify Hard Problems
-- One difficulty I forsee is converting images to matricies as there are very few resources for doing so in javascript
-- An API that has word problems we can use would be nice but, as of such we have not found one yet
+- One difficulty I foresee is converting images to matrices as there are very few resources for doing so in JavaScript.
+- An API that has word problems we can use would be nice, but as of yet we have not found one.
