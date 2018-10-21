@@ -70,6 +70,13 @@ The Game is comprised of one main svg 'game board' which the user can hover thei
 The applet will take an image that is given to it, confirm that it is a .jpg as that is all it is meant to handle.  Then convert the image to a matrix and apply interpolation, backwards mapping, and geometric tests on it to move that image into a second image (similar to photoshop but 3 dimensional)
 [[images/homography.jpg]]
 ### 4.1.3 Robot Maze
+#### Requirements
+- A game engine
+- 3d graphics animation that adjust for position
+- an event loop that updates with every position change and contains game logic
+#### Breakdown:
+The applet will contain an avatar that can move in 4 directions and must traverse a maze they are located in to the end.  They will have an overhead view to traverse properly
+[[images/mazeGame.jpeg]]
 ### 4.1.4 Translation Matrix
 #### Requirements
 - Math.js for matrix multiplication
@@ -77,7 +84,7 @@ The applet will take an image that is given to it, confirm that it is a .jpg as 
 - a converter from .jpg to matrix and back
 #### Breakdown:
 The applet with take an image given to it along with parameters for translation, scaling, and rotation.  Then it will convert the image to a matrix and apply the parameters; outputing the results to screen for the user to see
-[[images/matrixTransfomrs.jpeg]
+[[images/matrixTransforms.jpeg]
 ### 4.1.5 Word Problems
 #### Requirements
 - Possibly an API for the word problems
