@@ -23,6 +23,7 @@ Our Work Assignments are being stored on Trello.
 [Status Report 2](https://github.com/a1994lex/math-but-more/blob/statusReportWeek2/src/resources/CS428-weekly-status-report%202.pdf)
 [Status Report 3](https://github.com/a1994lex/math-but-more/blob/statusReportWeek3/docs/CS428-weekly-status-report%203.pdf)
 [Status Report 4](https://github.com/a1994lex/math-but-more/blob/master/docs/CS428-weekly-status-report%204.pdf)
+[Status Report 5](https://github.com/a1994lex/math-but-more/blob/statusReportWeek5/docs/CS428-weekly-status-report%205.pdf)
 
 [Org Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek1/src/resources/OrgChart.pdf)
 
@@ -32,3 +33,5 @@ Our Work Assignments are being stored on Trello.
 
 [Pert Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek3/docs/PERT%20Diagram%20(1).pdf)
 [Gantt Chart](https://github.com/a1994lex/math-but-more/blob/statusReportWeek3/docs/Gantt%20Chart%20-%20Main.pdf)
+
+[Test Plan](https://github.com/a1994lex/math-but-more/blob/statusReportWeek5/docs/CS428-weekly-status-report%205.pdf)
