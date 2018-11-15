@@ -23,9 +23,9 @@
 * UI design will follow Mortensen's Law:
    > The number of steps required to perform an action should be inversely proportional to the frequency with which that action is taken.
 ## Landing Page
-* Simple "Get Started" call-to-action button that leads to an in-place grade range selection (set of buttons), e.g K-2, 3-5, 6-8, 9-12
-  * For now, only the 6-8 button will be functional (the others will be greyed out)
-  * Page stores selection in cookie and assumes that selection on future visits
+* Simple list of applets available at this time.
+  * Later on, we will add a landing page which allows a user to choose a grade level, and from there direct the user to the simple list of applets, only providing the applets needed for the user's grade level)
+* Page stores selection in cookie and assumes that selection on future visits
 * [Hero image](https://uxplanet.org/images-that-dont-stink-how-to-choose-pictures-for-a-landing-page-391a05ebde73)? (App mascot?)
 * Testimonials / Reviews / Acclaim from real teachers
 * Link to "About" page
@@ -58,10 +58,10 @@ This is a mini-game that encourages the user to do math that involves negative n
 # Milestones
 ## 12 November
 * [Applets list page](#applets-list) completed 
-* Three applets completed (see [descriptions](#applet-pages))
+* Four applets completed (see [descriptions](#applet-pages))
 ## 10 December
 * [Landing page](#landing-page) completed 
-* All five applets completed (see [descriptions](#applet-pages))
+* All six applets completed, with the first four being polished (i.e. better styling, and user experience flow) (see [descriptions](#applet-pages))
 # Technologies & Tools
 ## Frontend (General)
 * React
@@ -73,7 +73,6 @@ This is a mini-game that encourages the user to do math that involves negative n
 ## Backend (General)
 * Amazon Web Services
 * NodeJS
-* [Flow](https://flow.org/en/) (for enforcing stronger variable types)
 ## Applets
 ### Word Problems Applet
 * A map of questions with the keys being the questions and the data on the other end being the answers
@@ -86,17 +85,23 @@ This is a mini-game that encourages the user to do math that involves negative n
 * the focus will only be on .jpg images as the biggest amount of work is converting an image to a matrix; the matrix math can be done with the math.js library in react
 ### Transformation Matrices Applet
 * this is similar to the homography applet in terms of critical functionality, however the focus for this is rotating, translating, and scaling an image
-* there will probably need to be limits to the degree an image can be manipulated but we have not decided on those yet
+* There are no limits to the degree an image can be manipulated, however the image is bound to an SVG path frame.
 ### Programmable Robot in Maze Applet
-* [Blockly](https://developers.google.com/blockly/) for programming the robot via user-created JS
+* Velocity, time, and angle projections will be input for programming a robot through a given path with user-created JS and widgets.
+* This applet is perhaps the most different form the other applets, because it is run on a game engine featuring PixieJS which utilizes WebGL for animations and graphics.
+* This code is currently incompatible with the react app we are implementing so it will be run on a separate endpoint and viewed in an iFrame on the react app.
 ### Angles.yum Applet
-* Look at what [slither.io](slither.io) uses for mouse following?
+* Mouse hover detection over a game board triggers the movement of a dynamic growing pie chart image.
+* Game pieces will be added to the board randomly, which are angle measurements in both degrees and radian.
+* As angles are eaten by the piechart, the pie chart grows accordingly.
+* An algorithm will be implemented that will determine target angles that the pie chart must achieve, and points will be awarded. 
 ### Negation Reflex
 * This has to do with adding and subtracting numbers that may or may not be negative, its a confusing concept for middle schoolers
 * Allows users to input an answer to the problem given and then compare the results with the correct answer.
 # Other
 ## Optional fancy features
 * [App Mascot](https://medium.com/@rick.enrico/how-a-brand-mascot-can-make-your-business-more-personable-24320364a635)? 
+* A way to filter applets
   * An anthropomorphized calculator named "Clicky"
 ## What We're NOT Building
 * An "edutainment" games site (e.g. CoolMathGames)
