@@ -76,7 +76,7 @@ The applet will take an image that is given to it, confirm that it is a .jpg as 
 - an event loop that updates with every position change and contains game logic
 #### Breakdown:
 The applet will contain an avatar that can move in 4 directions and must traverse a maze they are located in to the end.  They will have an overhead view to traverse properly
-[[images/mazeGame.jpeg]]
+[[images/robotmaze.png]]
 ### 4.1.4 Translation Matrix
 #### Requirements
 - Math.js for matrix multiplication
